@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table width="500px" height="100px" style="text-align: center;">
+        <tr>
+            <th><img src="imagens/logo.png" width="90px" height="90px" ></th>
+            <th> <a id="inicio" href="index.html" >Inicio</a></th>
+            <th> <a id="inscricao" href="inscricao.html" >Inscrição</a></th>
+            <th> <a id="horario" href="horario.html">Horários</a></th>
+            <th> <a id="contato" href="contato.html">Contato</a></th>
+
+        </tr>
+    </table>
+    <h1>Formulário de Inscrição</h1>
+    <label form="nome">Nome completo:</label>
+    <br>
+    <input type="text" name="nome" id="nome" placeholder="Seu nome">
+    <br>
+    <br>
+    <label form="email">Email:</label>
+    <br>
+    <input type="email" name="email" id="email" placeholder="Seu email">
+    <br>
+    <br>
+    <label for="nasc">Data de Nascimento*:</label>
+    <br>
+    <input type="date" id="nasc" name="nascimento">
+    <br>
+<br>
+<label for="cd">Curso desejado: </label>
+<select name="curso" id="cd" placeholder="Selecione o curso" >
+        <option value="">Selecione o curso</option>
+        <br>
+            <option value="v">Violão</option>
+            <option value="p">Piano</option>
+            <option value="ba">Bateria</option>
+</select>
+<br>
+<br>
+    <label for="hor"> Horario preferido: </label>
+<br>
+<br>
+    <input type="radio" name="m" id="manha" value="M" >
+    <label for="manha" >Manhã </label>
+    <input type="radio" name="t" id="tarde" value="t">
+    <label for="tarde" >Tarde</label>
+     <input type="radio" name="n" id="noite" value="n">
+    <label for="n" >Noite</label>
+    <br>
+<br>
+<input type="submit" value="Enviar">
+<input type="reset" value="Limpar">
+
+</body>
+</html>
